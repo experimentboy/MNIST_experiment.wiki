@@ -9,3 +9,4 @@ Initial approach:
 
 2nd step:
 * Use digit dataset from kaggle.
+* Kaggle competition result : Your submission scored 0.93871
