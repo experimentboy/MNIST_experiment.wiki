@@ -9,8 +9,10 @@ Learn computer vision fundamentals with the famous MNIST data
 
 ## Initial approach in python:
 * Play with digit dataset from sklearn.
+* Build model using multi layer Perceptron.
 * Investigate efficiency of NN parameters.
 
 ## 2nd step in python:
 * Use digit dataset from kaggle.
+* Build model using multi layer Perceptron.
 * Kaggle competition result : Your submission scored 0.93871.
