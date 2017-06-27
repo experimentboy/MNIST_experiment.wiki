@@ -5,7 +5,7 @@ Learn computer vision fundamentals with the famous MNIST data
 
 ## Pre-work in matlab:
 * Followed Machine learning course from Andrew NG
-* Completed exercise 4 (Neural Networks Learning)
+* Completed exercise 4 (Neural Networks Learning on MNIST digit recognition)
 
 ## Initial approach in python:
 * Play with digit dataset from sklearn.
