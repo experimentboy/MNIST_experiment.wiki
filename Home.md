@@ -13,4 +13,4 @@ Learn computer vision fundamentals with the famous MNIST data
 
 ## 2nd step in python:
 * Use digit dataset from kaggle.
-* Kaggle competition result : Your submission scored 0.93871
+* Kaggle competition result : Your submission scored 0.93871.
