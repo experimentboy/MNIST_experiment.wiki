@@ -1,12 +1,16 @@
 Welcome to the MNIST_experiment wiki!
 
-Goal:
+# Goal:
 Learn computer vision fundamentals with the famous MNIST data
 
-Initial approach:
+## Pre-work in matlab:
+Followed Machine learning course from Andrew NG
+Completed exercise 4 (Neural Networks Learning)
+
+## Initial approach in python:
 * Play with digit dataset from sklearn.
 * Investigate efficiency of NN parameters.
 
-2nd step:
+## 2nd step in python:
 * Use digit dataset from kaggle.
 * Kaggle competition result : Your submission scored 0.93871
