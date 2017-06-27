@@ -4,8 +4,8 @@ Welcome to the MNIST_experiment wiki!
 Learn computer vision fundamentals with the famous MNIST data
 
 ## Pre-work in matlab:
-Followed Machine learning course from Andrew NG
-Completed exercise 4 (Neural Networks Learning)
+* Followed Machine learning course from Andrew NG
+* Completed exercise 4 (Neural Networks Learning)
 
 ## Initial approach in python:
 * Play with digit dataset from sklearn.
